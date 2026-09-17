@@ -135,7 +135,7 @@ const brandContent = {
       "Instagram Campaigns",
       "AI Creative Studio",
       "Content Design",
-    ],
+    ],   
     projects: ["Brand Identity", "Instagram Campaign", "Reel Editing"],
   },
 } satisfies Record<
